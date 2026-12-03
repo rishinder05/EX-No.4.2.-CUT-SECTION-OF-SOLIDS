@@ -12,7 +12,7 @@ To create the solid model from given drawing and section the solid model
 
 ## PROCEDURE:
 1. Start a sketch along the center reference line and draw the angled lower base profile with a 1.366 horizontal span and 0.148 vertical offset.
-2. Extend the vertical wall upward with a 0.123 thickness up to a 1.501 height, then add the curved arc section of diameter Ø2.113 to form the closed cross-section.
+2. Extend the vertical wall upward with a 0.123 thickness up to a 1.501 height, then add the curved arc section of diameter 2.113 to form the closed cross-section.
 3. Apply sketch constraints and dimensions to lock in the profile geometry and wall thickness.
 4. Click Finish Sketch to complete the profile for further 3D modeling.
  <img width="866" height="705" alt="image" src="https://github.com/user-attachments/assets/0ee88f4c-a540-497d-8a08-bfe416c1a422" />
