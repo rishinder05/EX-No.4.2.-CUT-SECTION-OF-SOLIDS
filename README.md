@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:04.12.2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,38 +11,20 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+1. Start a sketch along the center reference line and draw the angled lower base profile with a 1.366 horizontal span and 0.148 vertical offset.
+2. Extend the vertical wall upward with a 0.123 thickness up to a 1.501 height, then add the curved arc section of diameter Ø2.113 to form the closed cross-section.
+3. Apply sketch constraints and dimensions to lock in the profile geometry and wall thickness.
+4. Click Finish Sketch to complete the profile for further 3D modeling.
+ <img width="866" height="705" alt="image" src="https://github.com/user-attachments/assets/0ee88f4c-a540-497d-8a08-bfe416c1a422" />
 
 ## INPUT:
 
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="857" height="761" alt="image" src="https://github.com/user-attachments/assets/82547405-b87d-42bb-9ac7-b08e548b225c" />
 
+<img width="1095" height="772" alt="image" src="https://github.com/user-attachments/assets/5c6cb15b-f74d-459b-bd22-29800bf48575" />
 
 ## RESULT:
 Thus, the cut section for solid model is created.
